@@ -1,4 +1,4 @@
-## Mind-altering gadgets.
+# mvtagen: mind-altering gadgets.
 
 I've been building projects for many years to tap into, unleash, and augment humans' mental abilities. I've spoken about it publicly at an SF Nerd Nite in 2017, and BDYHAX West 2018 (where I introduced the GlowUp). Here are some of those projects – past, present, and in progress.
 
