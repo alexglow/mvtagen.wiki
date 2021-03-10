@@ -12,12 +12,10 @@ A [ke](https://en.wikipedia.org/wiki/Traditional_Chinese_timekeeping#One-hundred
 Said to be used by Salvador Dalí, a method that allows the user to slip halfway into sleep and dreaming, then reawaken – harnessing the creative and problem-solving power of the liminal mental state. In my interpretations, a haptic motor is again used.
 
 ### Lucid dreaming mask
-
+Becoming awake within the dream state, one can explore new worlds, safely experience any activity, and even learn new skills. A lucid dreaming mask provides gentle stimulation – through light or other means – during REM sleep, to signal their state to the dreamer.
 
 ### GlowUp // alertness, circadian rhythm tuning
-
+With proper techniques and safe frequencies, blue light can be shone across the eyes to simulate daylight. This can re-align one's circadian rhythms to alleviate jet lag, promote alertness, and even – according to some research – help with seasonal affective disorder (SAD) in the same way as a large-format SAD lamp.
 
 ### Brainwave-controlled robots and fashion
-
-
-### ASMR // relaxation
+EEG (encephalogram) technology can be used to detect one's brainwaves, which are then used to control motors and more.
