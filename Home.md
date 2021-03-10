@@ -13,7 +13,7 @@ Promise yourself 25 minutes of work, then 5 minutes of rest. Devised by [Frances
 * 2018: [Pomodoro timer](https://www.hackster.io/glowascii/pomodoro-sand-timer-on-micro-bit-564e26) with Micro:bit
 
 ### Creativity button // hypnagogic thought
-Said to be used by Salvador Dalí, a method that allows the user to slip halfway into sleep and dreaming, then reawaken – harnessing the creative and problem-solving power of the liminal mental state. In my interpretations, a haptic motor is again used.
+Said to be used by Salvador Dalí, a method that allows the user to slip halfway down into sleep, then reawaken, sometimes multiple times – harnessing the creative and problem-solving power of liminal mental states. In my interpretations, a haptic motor is again used.
 * 2015: [Nautilus Mind Pendant](https://www.hackster.io/glowascii/nautilus-5699c5) with TinyLily
 * 2018: [Creativity Button](https://www.hackster.io/glowascii/the-creativity-button-b0f608) with LightBlue Bean in Amazon Dash button enclosure
 
