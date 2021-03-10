@@ -5,31 +5,31 @@ I've been building projects for many years to tap into, unleash, or augment huma
 ### Ke timer // mindfulness
 A [ke](https://en.wikipedia.org/wiki/Traditional_Chinese_timekeeping#One-hundredth_of_a_day:_K%C3%A8) is 1/100 of a day,
  or 14.4 minutes. A haptic motor vibrates once per ke, to help the wearer note the passage of time and "check in" with themself.
-* 2014: [DreamGlass](https://www.hackster.io/glowascii/lucidity-lens-wip-a0e679) (WIP)
-* 2015: [Hypnos Pendant](https://www.hackster.io/glowascii/hypnos-pendant-c294c4)
+* 2014: [DreamGlass](https://www.hackster.io/glowascii/lucidity-lens-wip-a0e679) (WIP) with TinyLily
+* 2015: [Hypnos Pendant](https://www.hackster.io/glowascii/hypnos-pendant-c294c4) with LightBlue Bean
 
 ### Pomodoro timer // focus
 25 minutes of work, 5 minutes of rest. Devised by [Francesco Cirillo](https://en.wikipedia.org/wiki/Pomodoro_Technique) using a tomato-shaped kitchen timer.
-* 2018: [Pomodoro timer on Micro:bit](https://www.hackster.io/glowascii/pomodoro-sand-timer-on-micro-bit-564e26)
+* 2018: [Pomodoro timer](https://www.hackster.io/glowascii/pomodoro-sand-timer-on-micro-bit-564e26) with Micro:bit
 
 ### Creativity button // hypnagogic thought
 Said to be used by Salvador Dalí, a method that allows the user to slip halfway into sleep and dreaming, then reawaken – harnessing the creative and problem-solving power of the liminal mental state. In my interpretations, a haptic motor is again used.
-* 2015: [Nautilus Mind Pendant](https://www.hackster.io/glowascii/nautilus-5699c5)
-* 2018: [Creativity Button](https://www.hackster.io/glowascii/the-creativity-button-b0f608) with Amazon Dash button enclosure
+* 2015: [Nautilus Mind Pendant](https://www.hackster.io/glowascii/nautilus-5699c5) with TinyLily
+* 2018: [Creativity Button](https://www.hackster.io/glowascii/the-creativity-button-b0f608) with LightBlue Bean in Amazon Dash button enclosure
 
 ### Lucid dreaming mask
 Becoming awake within the dream state, one can explore new worlds, safely experience any activity, and even learn new skills. A lucid dreaming mask provides gentle stimulation – through light or other means – during REM sleep, to signal their state to the dreamer.
-* 2017: [LD mask](https://www.hackster.io/glowascii/lucid-dreaming-mask-75e850) with Adafruit Gemma
+* 2017: [LD mask](https://www.hackster.io/glowascii/lucid-dreaming-mask-75e850) with Adafruit Gemma M0
 
 ### GlowUp // alertness, circadian rhythm tuning
 With proper techniques and safe frequencies, blue light can be shone across the eyes to simulate daylight. This can re-align one's circadian rhythms to alleviate jet lag, promote alertness, and even – according to some research – help with seasonal affective disorder (SAD) in the same way as a large-format SAD lamp.
 * First version, 2018: [GlowUp](https://www.hackster.io/glowascii/glowup-anti-sad-and-jet-lag-wearable-a25021)
 * Second version, 2020: ["Wonder Woman" Mind Tiara](https://www.hackster.io/glowascii/wonder-woman-mind-tiara-e702e3)
-* Third version: coming soon (custom flex PCB)
+* Third version: coming soon (with custom flex PCB)
 
 ### Brainwave-controlled robots and fashion
 EEG (encephalogram) technology can be used to detect one's brainwaves, which are then used to control motors and more.
-* 2014: [Brainwave Wings](https://www.hackster.io/glowascii/breadboard-dreams-hot-couture-brainwave-controlled-wings-6c5899)
-* 2014: [NeuroSky MindWave Teardown / Comfort Upgrade](https://www.hackster.io/glowascii/neurosky-mindflex-teardown-comfort-upgrade-7b41be)
-* 2014: [Mesh Your Brain](https://www.hackster.io/glowascii/mesh-your-brain-390d25) with Pinoccio
-* 2018: [Thinker Blinker](https://www.hackster.io/glowascii/thinker-blinker-61406b) (with Moheeb Zara)
+* 2014: [Brainwave Wings](https://www.hackster.io/glowascii/breadboard-dreams-hot-couture-brainwave-controlled-wings-6c5899) with NeuroSky MindFlex
+* 2014: [NeuroSky MindWave Teardown / Comfort Upgrade](https://www.hackster.io/glowascii/neurosky-mindflex-teardown-comfort-upgrade-7b41be) with MindFlex
+* 2014: [Mesh Your Brain](https://www.hackster.io/glowascii/mesh-your-brain-390d25) with MindFlex + Pinoccio
+* 2018: [Thinker Blinker](https://www.hackster.io/glowascii/thinker-blinker-61406b) with Particle Photon (with Moheeb Zara!)
