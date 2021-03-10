@@ -9,7 +9,7 @@ A [ke](https://en.wikipedia.org/wiki/Traditional_Chinese_timekeeping#One-hundred
 * 2015: [Hypnos Pendant](https://www.hackster.io/glowascii/hypnos-pendant-c294c4) with LightBlue Bean
 
 ### Pomodoro timer // focus
-25 minutes of work, 5 minutes of rest. Devised by [Francesco Cirillo](https://en.wikipedia.org/wiki/Pomodoro_Technique) using a tomato-shaped kitchen timer.
+Promise yourself 25 minutes of work, then 5 minutes of rest. Devised by [Francesco Cirillo](https://en.wikipedia.org/wiki/Pomodoro_Technique) using a tomato-shaped kitchen timer.
 * 2018: [Pomodoro timer](https://www.hackster.io/glowascii/pomodoro-sand-timer-on-micro-bit-564e26) with Micro:bit
 
 ### Creativity button // hypnagogic thought
