@@ -5,8 +5,9 @@ I've been building projects for many years to tap into, unleash, and augment hum
 ### Ke timer // mindfulness
 A [ke](https://en.wikipedia.org/wiki/Traditional_Chinese_timekeeping#One-hundredth_of_a_day:_K%C3%A8) is 1/100 of a day,
  or 14.4 minutes. A haptic motor vibrates once per ke, to help the wearer note the passage of time and "check in" with themself.
-* 2014: [DreamGlass](https://www.hackster.io/glowascii/lucidity-lens-wip-a0e679) (WIP) with TinyLily
+* 2014: [DreamGlass](https://www.hackster.io/glowascii/lucidity-lens-wip-a0e679) (WIP) with TinyCircuits' TinyLily
 * 2015: [Hypnos Pendant](https://www.hackster.io/glowascii/hypnos-pendant-c294c4) with LightBlue Bean
+* 2015: [TinyScreen Decimal Clock](https://www.hackster.io/glowascii/tinyscreen-decimal-clock-cb3df7) with TinyCircuits' TinyScreen
 
 ### Pomodoro timer // focus
 Promise yourself 25 minutes of work, then 5 minutes of rest. Devised by [Francesco Cirillo](https://en.wikipedia.org/wiki/Pomodoro_Technique) using a tomato-shaped kitchen timer.
@@ -14,7 +15,7 @@ Promise yourself 25 minutes of work, then 5 minutes of rest. Devised by [Frances
 
 ### Creativity button // hypnagogic thought
 Said to be used by Salvador Dalí, a method that allows the user to slip halfway down into sleep, then reawaken, sometimes multiple times – harnessing the creative and problem-solving power of liminal mental states. In my interpretations, a haptic motor is again used.
-* 2015: [Nautilus Mind Pendant](https://www.hackster.io/glowascii/nautilus-5699c5) with TinyLily
+* 2015: [Nautilus Mind Pendant](https://www.hackster.io/glowascii/nautilus-5699c5) with TinyCircuits' TinyLily
 * 2018: [Creativity Button](https://www.hackster.io/glowascii/the-creativity-button-b0f608) with LightBlue Bean in Amazon Dash button enclosure
 
 ### Lucid dreaming mask
