@@ -1,6 +1,6 @@
 # mvtagen: mind-altering gadgets.
 
-For many years, I've been building projects to unleash, tap into, and augment humans' mental abilities. I've spoken about it publicly at an SF Nerd Nite in 2017, and BDYHAX West 2018 (where I introduced the GlowUp). Here are some of those projects – past, present, and in progress.
+For many years, I've been building projects to unleash, tap into, and augment humans' mental abilities. I've spoken about it publicly at SF Nerd Nite in 2017, and BDYHAX West 2018 (where I introduced the GlowUp). Here are some of those projects – past, present, and in progress.
 
 ### Ke timer // mindfulness
 A [ke](https://en.wikipedia.org/wiki/Traditional_Chinese_timekeeping#One-hundredth_of_a_day:_K%C3%A8) is 1/100 of a day,
