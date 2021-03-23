@@ -23,7 +23,7 @@ Becoming awake within the dream state, one can explore new worlds, safely experi
 * 2017: [LD mask](https://www.hackster.io/glowascii/lucid-dreaming-mask-75e850) with Adafruit Gemma M0
 
 ### GlowUp // alertness, circadian rhythm tuning
-With proper techniques and safe frequencies, blue light can be shone across the eyes to simulate daylight. This can re-align one's circadian rhythms to alleviate jet lag, promote alertness, and even – according to some research – help with seasonal affective disorder (SAD) in the same way as a large-format SAD lamp.
+With proper techniques and safe frequencies, blue light can be shone across the eyes to simulate daylight. This can nudge one's circadian rhythms to alleviate jet lag, promote alertness, and even – according to some research – help with seasonal affective disorder (SAD) in the same way as a large-format SAD lamp.
 * First version, 2018: [GlowUp](https://www.hackster.io/glowascii/glowup-anti-sad-and-jet-lag-wearable-a25021)
 * Second version, 2020: ["Wonder Woman" Mind Tiara](https://www.hackster.io/glowascii/wonder-woman-mind-tiara-e702e3)
 * Third version: coming soon (with custom flex PCB)
