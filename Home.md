@@ -34,3 +34,6 @@ EEG (encephalogram) technology can be used to detect one's brainwaves, which are
 * 2014: [NeuroSky MindWave Teardown / Comfort Upgrade](https://www.hackster.io/glowascii/neurosky-mindflex-teardown-comfort-upgrade-7b41be) with MindFlex
 * 2014: [Mesh Your Brain](https://www.hackster.io/glowascii/mesh-your-brain-390d25) with MindFlex + Pinoccio
 * 2018: [Thinker Blinker](https://www.hackster.io/glowascii/thinker-blinker-61406b) with Particle Photon (with Moheeb Zara!)
+
+### Breathing trainer
+I'm planning a keychain breath training device that will give visual indications for [4-7-8 breathing](https://www.healthline.com/health/4-7-8-breathing).
