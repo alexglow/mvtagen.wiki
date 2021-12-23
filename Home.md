@@ -37,3 +37,6 @@ EEG (encephalogram) technology can be used to detect one's brainwaves, which are
 
 ### Breathing trainer
 I'm planning a keychain breath training device that will give visual indications for [4-7-8 breathing](https://www.healthline.com/health/4-7-8-breathing).
+
+### Habit breaker
+* 2018: [Habit Breaker code for Adafruit's Circuit Playground Express](https://www.hackster.io/glowascii/the-habit-breaker-8701f8)
