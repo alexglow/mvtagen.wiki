@@ -36,8 +36,8 @@ EEG (encephalogram) technology can be used to detect one's brainwaves, which are
 * 2018: [Thinker Blinker](https://www.hackster.io/glowascii/thinker-blinker-61406b) with Particle Photon (with Moheeb Zara!)
 
 ### Breath trainer // for relaxation and slowing heart rate
-I'm planning a keychain breath training device that will give visual indications for [4-7-8 breathing](https://www.healthline.com/health/4-7-8-breathing). In the meantime, I've tested the concept on Kitty Yeung's BLE flower brooch.
-* 2021: [CoolBloom](https://www.hackster.io/glowascii/coolbloom-4-7-8-deep-breathing-guide-6aec10)
+I'm planning a keychain breath training device that will give visual indications for [4-7-8 breathing](https://www.healthline.com/health/4-7-8-breathing). In the meantime, I've tested out the concept on another wearable platform.
+* 2021: [CoolBloom](https://www.hackster.io/glowascii/coolbloom-4-7-8-deep-breathing-guide-6aec10) with Kitty Yeung's BLE flower brooch
 
 ### Habit breaker
 * 2018: [Habit Breaker code for Adafruit's Circuit Playground Express](https://www.hackster.io/glowascii/the-habit-breaker-8701f8)
