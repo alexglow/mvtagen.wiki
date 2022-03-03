@@ -26,8 +26,8 @@ Becoming awake within the dream state, one can explore new worlds, safely experi
 ### GlowUp // for alertness & circadian rhythm tuning
 With proper techniques and safe frequencies, blue light can be shone across the eyes to simulate daylight. This can nudge one's circadian rhythms to alleviate jet lag, promote alertness, and even – according to some research – help with seasonal affective disorder (SAD) in the same way as a large-format SAD lamp.
 * Third version: coming soon (with custom flex PCB)
-* Second version, 2020: ["Wonder Woman" Mind Tiara](https://www.hackster.io/glowascii/wonder-woman-mind-tiara-e702e3)
-* First version, 2018: [GlowUp](https://www.hackster.io/glowascii/glowup-anti-sad-and-jet-lag-wearable-a25021)
+* 2020: v2, ["Wonder Woman" Mind Tiara](https://www.hackster.io/glowascii/wonder-woman-mind-tiara-e702e3)
+* 2018: v1, [GlowUp](https://www.hackster.io/glowascii/glowup-anti-sad-and-jet-lag-wearable-a25021)
 
 ### Brainwave-controlled robots and fashion
 EEG (encephalogram) technology can be used to detect one's brainwaves, which are then used to control motors and more.
