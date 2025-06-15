@@ -42,3 +42,6 @@ I'm planning a keychain breath training device that will give visual indications
 
 ### Habit breaker
 * 2018: [Habit Breaker code for Adafruit's Circuit Playground Express](https://www.hackster.io/glowascii/the-habit-breaker-8701f8)
+
+### Binaural beats
+* 2012: [PureData binaural beats generator](https://github.com/alexglow/binaural-gen) – I used to try and use binaural beats tracks from the internet to induce lucid dreaming, but they only ever gave me a headache. This is a generator I wrote to create your own using a comfortable pair of frequencies.
