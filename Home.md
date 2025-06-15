@@ -7,6 +7,7 @@ A [ke](https://en.wikipedia.org/wiki/Traditional_Chinese_timekeeping#One-hundred
  or 14.4 minutes. A haptic motor vibrates once per ke, to help the wearer note the passage of time and "check in" with themself.
 * 2015: [TinyScreen Decimal Clock](https://www.hackster.io/glowascii/tinyscreen-decimal-clock-cb3df7) with TinyCircuits' TinyScreen  
 * 2015: [Hypnos Pendant](https://www.hackster.io/glowascii/hypnos-pendant-c294c4) with LightBlue Bean  
+* 2015: [GeekTool script](https://github.com/alexglow/dlc-for-life) to display ke on your desktop  
 * 2014: [DreamGlass](https://www.hackster.io/glowascii/lucidity-lens-wip-a0e679) (WIP) with TinyCircuits' TinyLily
 
 ### Pomodoro timer // for focus
