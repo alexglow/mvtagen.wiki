@@ -42,7 +42,7 @@ A [ke](https://en.wikipedia.org/wiki/Traditional_Chinese_timekeeping#One-hundred
 
 ### Pomodoro timer // for focus
 Promise yourself 25 minutes of work, then 5 minutes of rest. Devised by [Francesco Cirillo](https://en.wikipedia.org/wiki/Pomodoro_Technique) using a tomato-shaped kitchen timer.
-* 2022: [Pomodoro app for card10](https://badge.team/projects/pomodoro) – the CCCamp 2019 wearable watch-style badge with ECG, etc.
+* 2022: [Pomodoro app for card10](https://hatchery.badge.team/projects/pomodoro) – the CCCamp 2019 wearable watch-style badge with ECG, etc.
 * 2018: [Pomodoro timer](https://www.hackster.io/glowascii/pomodoro-sand-timer-on-micro-bit-564e26) with Micro:bit
 
 ### Breath trainer // for relaxation and slowing heart rate
